@@ -2,6 +2,7 @@ motogadget
 
 R1200R 소모품 권장 스펙 (R9T 꺼 아님)
 https://m.blog.naver.com/yakult74/220068800742
+```
 1. 엔진오일 4리터 
 형식 SAE 15w50 API SJ, JASO MA2
 2. 기어박스오일 700ml
@@ -20,3 +21,4 @@ SAE 75W90, GL-5
 10. 에어 필터
 11. 배터리
 모토뱃 MBTX12U
+```
