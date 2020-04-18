@@ -1,5 +1,10 @@
 motogadget
 
+
+차대 z420011
+https://www.realoem.com/bmw/enUS/partgrp?id=0A06-EUR-03-2014-K21-BMW-R_nineT_0A06%2C_0A16_
+
+
 R1200R 소모품 권장 스펙 (R9T 꺼 아님)
 https://m.blog.naver.com/yakult74/220068800742
 ```
